@@ -4,127 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Заметки</title>
-    <style>
-        /* Обновленные стили для заметок */
-        .note-container {
-            width: 100%;
-            max-width: 600px;
-            margin-top: 20px;
-            padding: 25px;
-            background-color: white;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        .note-inputs {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        input[type="text"], 
-        textarea {
-            width: 100%;
-            padding: 12px;
-            font-size: 16px;
-            border: 2px solid #e0e0e0;
-            border-radius: 8px;
-            transition: border-color 0.3s;
-        }
-
-        input[type="text"]:focus,
-        textarea:focus {
-            border-color: #4CAF50;
-            outline: none;
-        }
-
-        .note {
-            background-color: #f8f9fa;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 15px;
-            border: 2px solid #e9ecef;
-            cursor: pointer;
-            transition: all 0.2s;
-            position: relative;
-        }
-
-        .note:hover {
-            background-color: #e9ecef;
-        }
-
-        .note.completed {
-            background-color: #e8f5e9;
-            border-color: #a5d6a7;
-            opacity: 0.8;
-        }
-
-        .note.completed .note-title,
-        .note.completed .note-content {
-            text-decoration: line-through;
-            color: #757575;
-        }
-
-        .note-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 15px;
-        }
-
-        .note-title {
-            font-size: 18px;
-            font-weight: bold;
-            color: #2c3e50;
-            margin: 0;
-            transition: all 0.2s;
-        }
-
-        .note-content {
-            color: #495057;
-            line-height: 1.6;
-            white-space: pre-wrap;
-            transition: all 0.2s;
-        }
-
-        .edit-mode {
-            background-color: #fff8e1;
-            border: 2px solid #ffd54f;
-        }
-
-        .task-actions {
-            display: flex;
-            gap: 8px;
-        }
-
-        .task-actions button {
-            background: none;
-            border: none;
-            cursor: pointer;
-            font-size: 16px;
-            padding: 4px;
-        }
-
-        .complete-checkbox {
-            position: absolute;
-            left: 10px;
-            top: 10px;
-            width: 20px;
-            height: 20px;
-            cursor: pointer;
-        }
-
-        .note-content-wrapper {
-            margin-left: 30px;
-        }
-
-        .task-time {
-            display: block;
-            font-size: 12px;
-            color: #757575;
-            margin-top: 10px;
-        }
-    </style>
+	<link rel = "stylesheet" href = "style tdl.css">
+  
 </head>
 <body>
 <div class="note-container">
@@ -132,9 +13,9 @@
     <div class="note-inputs">
         <input type="text" id="noteTitle" placeholder="Заголовок заметки">
         <textarea id="noteContent" placeholder="Содержание заметки..." rows="5"></textarea>
-        <button id="addNoteButton">➕ Создать заметку</button>
-        <button id="updateNoteButton" style="display: none;">💾 Сохранить изменения</button>
-        <button id="cancelEditButton" style="display: none;">❌ Отменить</button>
+        <button id="addNoteButton">Создать заметку</button>
+        <button id="updateNoteButton" style="display: none;">Сохранить изменения</button>
+        <button id="cancelEditButton" style="display: none;">Отменить</button>
     </div>
     <ul id="notesList" class="task-list"></ul>
 </div>
@@ -172,8 +53,8 @@
                     <div class="note-header">
                         <h3 class="note-title">${note.title}</h3>
                         <div class="task-actions">
-                            <button class="copyButton" title="Копировать">📋</button>
-                            <button class="deleteButton" title="Удалить">❌</button>
+                            <button class="copyButton" title="Копировать"></button>
+                            <button class="deleteButton" title="Удалить"></button>
                         </div>
                     </div>
                     <p class="note-content">${note.content}</p>
