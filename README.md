@@ -3,7 +3,7 @@
 > Простое веб-приложение для управления заметками с сохранением в localStorage браузера.
 
 ![HTML](https://img.shields.io/badge/HTML-73.2%25-orange)
-![CSS](https://img.shields.io/badge/CSS-26.8%25-purple)
+![CSS](https://img.shields.io/badge/CSS-26.8%25-purple) 
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ## Скриншоты
